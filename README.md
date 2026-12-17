@@ -11,7 +11,7 @@ An interactive Excel dashboard that analyses pizza sales performance across reve
 - [Recommendations](#-recommendations)
 - [Dashboard Features](#-dashboard-features)
 - [Workbook Structure](#-workbook-structure)
-- [Tools and Techniques](#-tools-and-techniques)
+- [Tools and Techniques](#tools-and-techniques)
 - [How to Use](#-how-to-use)
 - [Author](#-author)
 
