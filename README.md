@@ -2,11 +2,6 @@
 
 An interactive Excel dashboard that analyses pizza sales performance across revenue, orders, categories, sizes, time of day, day of week, months and quarters, with insights and recommendations for the business.
 
-<img width="1563" height="830" alt="KPI and Product performance dashborad" src="https://github.com/user-attachments/assets/68bb3d54-bd68-4e64-ba44-854428df4967" />
-<img width="1560" height="825" alt="Sales and Performance dashboard" src="https://github.com/user-attachments/assets/a7d6a5ce-3d13-4c38-a64f-39c4569e4be6" />
-
----
-
 ## 📑 Table of Contents
 
 - [Project Overview](#-project-overview)
@@ -16,15 +11,16 @@ An interactive Excel dashboard that analyses pizza sales performance across reve
 - [Recommendations](#-recommendations)
 - [Dashboard Features](#-dashboard-features)
 - [Workbook Structure](#-workbook-structure)
-- [Tools & Techniques](#-tools-techniques)
+- [Tools and Techniques](#-tools-and-techniques)
 - [How to Use](#-how-to-use)
 - [Author](#-author)
-
----
 
 ## 📌 Project Overview
 
 This project turns raw pizza order data into clear, actionable insights. The dashboard has two views: one for KPIs, category and revenue performance, and one for time-based trends (hour, day, month and quarter). Slicers let the viewer filter everything by quarter, category and size.
+
+<img width="1563" height="830" alt="KPI and Product performance dashborad" src="https://github.com/user-attachments/assets/68bb3d54-bd68-4e64-ba44-854428df4967" />
+<img width="1560" height="825" alt="Sales and Performance dashboard" src="https://github.com/user-attachments/assets/a7d6a5ce-3d13-4c38-a64f-39c4569e4be6" />
 
 ## ❓ Business Questions
 
@@ -121,7 +117,7 @@ This project turns raw pizza order data into clear, actionable insights. The das
 | **Product Performance Pivot** | Pivot tables for pizza and category performance |
 | **Sales Trend Pivot** | Pivot tables for time-based trends |
 
-## 🛠️ Tools & Techniques
+## Tools and Techniques
 
 - **Microsoft Excel**
 - Pivot Tables & Pivot Charts
