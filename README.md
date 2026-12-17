@@ -130,6 +130,20 @@ This project turns raw pizza order data into clear, actionable insights. The das
 - Data cleaning and preparation
 - Dashboard design and visual formatting
 
+## Functions
+``` Excel
+Cummularive Rev:=CALCULATE([Revenue Generated], FILTER(ALL(Main_table[order_date]), Main_table[order_date] <= MAX(Main_table[order_date])))
+```
+```
+Avg Order Value:=DIVIDE([Revenue Generated], DISTINCTCOUNT(Main_table[order_id]))
+```
+```
+Cat % of Total:=DIVIDE([Quantity sold], CALCULATE([Quantity sold],ALL(Main_table[category])))
+```
+```
+Avg per day:=DIVIDE(SUM(Main_table[quantity]), DISTINCTCOUNT(Main_table[order_date]))
+````
+
 ## 🚀 How to Use
 
 1. Download the Excel file from this repository.
