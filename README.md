@@ -118,10 +118,13 @@ This project turns raw pizza order data into clear, actionable insights. The das
 | **Sales Trend Pivot** | Pivot tables for time-based trends |
 
 ## Tools and Techniques
+<img width="1599" height="875" alt="DAX" src="https://github.com/user-attachments/assets/250e63c3-36f5-4698-9e81-d336f3295da0" />
+
 
 - **Microsoft Excel**
 - Pivot Tables & Pivot Charts
 - Power Query
+- Power Pivot for DAX
 - Slicers for interactive filtering
 - Data cleaning and preparation
 - Dashboard design and visual formatting
